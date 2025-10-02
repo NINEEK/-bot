@@ -1,0 +1,73 @@
+# ═══════════════════════════════════════════════════════
+# Telegram消息收集器 - Git忽略文件
+# 排除敏感信息和不必要的文件
+# ═══════════════════════════════════════════════════════
+
+# ────────── 敏感配置文件 ──────────
+config.py                    # 包含API密钥和手机号
+config_secure.py             # 安全配置
+
+# ────────── Telegram Session文件 ──────────
+*.session                    # Telegram登录会话
+*.session-journal
+
+# ────────── 数据文件 ──────────
+data/                        # 消息数据目录
+*.jsonl                      # 消息记录
+chat_selection.json          # 用户选择的群组配置
+
+# ────────── 日志文件 ──────────
+*.log
+logs/
+
+# ────────── Python缓存 ──────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ────────── IDE配置 ──────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ────────── 操作系统文件 ──────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ────────── 临时文件 ──────────
+*.tmp
+*.bak
+*.backup
+*.old
+
+# ────────── 其他 ──────────
+.env
+.venv
+venv/
+ENV/
+env/
+
+# ────────── 测试文件 ──────────
+test_*.py
+*_test.py
+tests/__pycache__/
